@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "571354788130",
+    "firebase_url": "https://post8pmobile-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "post8pmobile",
+    "storage_bucket": "post8pmobile.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:571354788130:android:b670c4701ff10502afb57b",
+        "android_client_info": {
+          "package_name": "com.list_249.post8pmobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAda-5yKnHA245NHpM7fqpc3KAmpmY8-Qs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
